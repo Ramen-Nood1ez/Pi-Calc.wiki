@@ -7,8 +7,3 @@ In this wiki, there will be two main sections (because there is two main Pi-Calc
 And the Web version will be like this:
 ***
 # |Web| ~~~~~
-
-
-***
-The wiki will be updated as soon as possible when the programs get updated.
-***
